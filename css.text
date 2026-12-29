@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #EAF2F8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #154360;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #2874A6;
+            font-size: 22px;
+        }
+
+        label {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #BDC3C7;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2874A6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #154360;
+        }
+
+        p {
+            text-align: center;
+            color: #555555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration System</h1>
+
+    <div class="container">
+        <h2>Student Details</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Registration Number:</label>
+            <input type="text" placeholder="Enter registration number">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email">
+
+            <label>Department:</label>
+            <select>
+                <option>Select Department</option>
+                <option>Biotechnology</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea placeholder="Enter your address"></textarea>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+</body>
+</html>
