@@ -1,0 +1,17 @@
+WITH Student (Registration_Number, Student_Name, Age, Gender, Department, Email, Phone_Number, Address) AS
+(
+    VALUES
+    ('SR001','Akash',20,'Male','Biotechnology','akash@gmail.com','9876500001','Bangalore'),
+    ('SR002','Meera',19,'Female','Computer Science','meera@gmail.com','9876500002','Coimbatore'),
+    ('SR003','Rohit',21,'Male','Mechanical','rohit@gmail.com','9876500003','Madurai'),
+    ('SR004','Swetha',20,'Female','Civil','swetha@gmail.com','9876500004','Hyderabad'),
+    ('SR005','Naveen',19,'Male','Biotechnology','naveen@gmail.com','9876500005','Pune'),
+    ('SR006','Kavitha',21,'Female','Electronics','kavitha@gmail.com','9876500006','Mumbai'),
+    ('SR007','Manoj',20,'Male','Computer Science','manoj@gmail.com','9876500007','Trichy'),
+    ('SR008','Aishwarya',19,'Female','Mechanical','aishwarya@gmail.com','9876500008','Kochi'),
+    ('SR009','Sanjay',21,'Male','Civil','sanjay@gmail.com','9876500009','Mysore'),
+    ('SR010','Pooja',20,'Female','Biotechnology','pooja@gmail.com','9876500010','Delhi')
+)
+SELECT *
+FROM Student
+ORDER BY Registration_Number;
